@@ -1,7 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/afterglow.png">
-  <source type="image/avif" srcset="assets/drive.avif">
-  <img src="assets/afterglow.png" width="100%" alt="A terminal over a coastal sunset runs whoami and prints kevinfoong.">
+  <img src="assets/drive.gif" width="100%" alt="A coupe follows a winding coastal highway at sunset. A terminal runs whoami and prints kevinfoong.">
 </picture>
 
 <h1 align="center">Hi there! <picture><source media="(prefers-reduced-motion: reduce)" srcset="scripts/logos/wave.svg"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋"></picture></h1>
@@ -18,8 +17,7 @@
 
 ## Canopy Suite
 
-- [**Canopy**](https://github.com/kevin9foong/canopy_app) runs coding agents and dev servers in one window.
-- Hand tasks between agents and see which one needs you.
+- [**Canopy**](https://github.com/kevin9foong/canopy_app): Run coding agents and dev servers together and hand tasks between agents.
 
 <p align="center">
 <a href="https://github.com/kevin9foong/canopy_app">
@@ -34,32 +32,27 @@
 
 ## 🚀 Experience
 
-<a href="https://www.open.gov.sg/"><img src="scripts/logos/ogp.svg" width="28" align="absmiddle" alt=""> <strong>Open Government Products</strong></a> • Software &amp; Product Engineering
+<img src="scripts/logos/ogp.svg" width="28" align="absmiddle" alt="">&nbsp; <a href="https://www.open.gov.sg/"><strong>Open Government Products</strong></a> • Software &amp; Product Engineering
 
-<a href="https://www.paypal.com/"><img src="scripts/logos/paypal.svg" width="28" align="absmiddle" alt=""> <strong>PayPal</strong></a> • Machine Learning &amp; Backend Software Engineering
+<img src="scripts/logos/paypal.svg" width="28" align="absmiddle" alt="">&nbsp; <a href="https://www.paypal.com/"><strong>PayPal</strong></a> • Machine Learning &amp; Backend Software Engineering
 
 ## 🎓 Education
 
-<a href="https://www.nus.edu.sg/"><img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="36" align="absmiddle" alt="NUS"> <strong>National University of Singapore</strong></a> • Computer Science
+<img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="36" align="absmiddle" alt="NUS">&nbsp; <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> • Computer Science
 
 ## 💻 Technical Skills
 
-### Full-stack Development
-![React](https://img.shields.io/badge/React-171938?style=for-the-badge&logo=react&logoColor=FFABCB)
-![TypeScript](https://img.shields.io/badge/TypeScript-171938?style=for-the-badge&logo=typescript&logoColor=FFABCB)
-![Java](https://img.shields.io/badge/Java-171938?style=for-the-badge&logo=openjdk&logoColor=FFABCB)
+<img src="scripts/logos/react.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://react.dev/"><strong>React</strong></a> &nbsp; <img src="scripts/logos/typescript.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.typescriptlang.org/"><strong>TypeScript</strong></a> &nbsp; <img src="scripts/logos/java.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.java.com/"><strong>Java</strong></a> • Full-stack Development
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-171938?style=for-the-badge&logo=amazon-aws&logoColor=FFABCB)
-![Pulumi](https://img.shields.io/badge/Pulumi-171938?style=for-the-badge&logo=pulumi&logoColor=FFABCB)
+<img src="scripts/logos/aws.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://aws.amazon.com/"><strong>AWS</strong></a> &nbsp; <img src="scripts/logos/pulumi.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.pulumi.com/"><strong>Pulumi</strong></a> • Cloud & Infrastructure
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-171938?style=for-the-badge&logo=mongodb&logoColor=FFABCB)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-171938?style=for-the-badge&logo=postgresql&logoColor=FFABCB)
+<img src="scripts/logos/mongodb.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.mongodb.com/"><strong>MongoDB</strong></a> &nbsp; <img src="scripts/logos/postgresql.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.postgresql.org/"><strong>PostgreSQL</strong></a> • Databases
 
-### Tooling
-![Docker](https://img.shields.io/badge/Docker-171938?style=for-the-badge&logo=docker&logoColor=FFABCB)
+<img src="scripts/logos/docker.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.docker.com/"><strong>Docker</strong></a> • Tooling
 
 <!-- stats:start -->
-<img src="assets/dashboard.svg" width="100%" alt="Public activity on 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
+  <img src="assets/dashboard.gif" width="100%" alt="Public activity on 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">
+</picture>
 <!-- stats:end -->

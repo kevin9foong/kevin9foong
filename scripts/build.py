@@ -1,8 +1,11 @@
 """Render the profile dashboard. Pass --refresh to update the public snapshot."""
+
 import argparse
+import drive
 from datetime import date, datetime, timezone
 import json
 from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
 from urllib.parse import urlencode
 from urllib.request import urlopen
 
@@ -18,7 +21,9 @@ QUERIES = {
 
 def count(kind, query):
     params = urlencode({"q": query + " is:public", "per_page": 1})
-    with urlopen(f"https://api.github.com/search/{kind}?{params}", timeout=20) as response:
+    with urlopen(
+        f"https://api.github.com/search/{kind}?{params}", timeout=20
+    ) as response:
         result = json.load(response)
     if result["incomplete_results"]:
         raise RuntimeError(f"Incomplete search for {query}")
@@ -26,43 +31,50 @@ def count(kind, query):
 
 
 def dashboard(snapshot):
+    """The miniature chase shares the hero's camera, palette and loop timing."""
     totals = snapshot["totals"]
-    peak = max(1, *totals.values())
     stamp = date.fromisoformat(snapshot["date"]).strftime("%d %b %Y")
-    parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="640" height="256" viewBox="0 0 640 256" font-family="Helvetica,Arial,sans-serif">
-<style>
-@media (prefers-reduced-motion: no-preference) {{
-  .level {{ animation: rise 950ms cubic-bezier(.16,1,.3,1) backwards }}
-  @keyframes rise {{ from {{ transform:scaleX(.035) }} to {{ transform:scaleX(1) }} }}
-}}
-</style>
-<defs>
-  <linearGradient id="sky" x2="1" y2=".5">
-    <stop stop-color="#0b163c"/><stop offset="1" stop-color="#321c43"/>
-  </linearGradient>
-  <linearGradient id="dusk">
-    <stop stop-color="#849aff"/><stop offset=".55" stop-color="#ec88c3"/><stop offset="1" stop-color="#ffb289"/>
-  </linearGradient>
-  <pattern id="ticks" width="8" height="20" patternUnits="userSpaceOnUse">
-    <rect width="6" height="20" fill="white"/>
-  </pattern>
-  <mask id="meter"><rect width="320" height="20" fill="url(#ticks)"/></mask>
-</defs>
-<rect width="640" height="256" rx="16" fill="url(#sky)"/>
-<text x="28" y="40" fill="#ffb6b3" font-size="17" font-weight="bold" letter-spacing="2">PUBLIC ACTIVITY</text>
-<text x="610" y="40" text-anchor="end" fill="#d3cff6" font-size="17">{stamp}</text>
-<path d="M28 58H612" stroke="#ffffff" stroke-opacity=".17"/>''']
+    panel = Image.new("RGB", (768, 238), "#100d2d")
+    draw = ImageDraw.Draw(panel)
+
+    def text(x, y, message, size, color):
+        draw.text((x, y), message, fill=color, font=ImageFont.load_default(size=size))
+
+    text(30, 18, "> public activity", 23, "#ffacb4")
+    text(236, 22, stamp, 18, "#c1b5e3")
     for i, (label, value) in enumerate(totals.items()):
-        length = max(1, round(40 * value / peak)) * 8 if value else 0
-        parts.append(f'''<g transform="translate(28 {78 + 44*i})">
-  <text y="17" fill="#ebeaff" font-size="20">{label}</text>
-  <g transform="translate(164)" mask="url(#meter)">
-    <rect width="320" height="20" fill="#49426a"/>
-    <rect class="level" style="animation-delay:{i*85}ms" width="{length}" height="20" fill="url(#dusk)"/>
-  </g>
-  <text x="582" y="18" text-anchor="end" fill="#fff4ea" font-size="25" font-weight="bold">{value:,}</text>
-</g>''')
-    return "\n".join(parts + ["</svg>", ""])
+        x, y = 30 + i % 2 * 193, 57 + i // 2 * 85
+        text(x, y, f"{value:,}", 40, "#fff3dc")
+        text(x, y + 45, label, 21, "#c5b8fa")
+
+    # Crossfade only the edge of the road scene, leaving the figures opaque.
+    mask = Image.new("L", (448, 238), 255)
+    for x in range(108):
+        u = x / 108
+        mask.paste(round(255 * u * u * (3 - 2 * u)), (x, 0, x + 1, 238))
+    frames = []
+    sky = drive.coast()
+    for i in range(drive.N):
+        scene = (
+            drive.frame(sky, i, compact=True)
+            .crop((108, 0, 650, 288))
+            .resize((448, 238), Image.Resampling.NEAREST)
+        )
+        frame = panel.copy()
+        frame.paste(scene, (320, 0), mask)
+        if i == 0:
+            palette = frame.quantize(colors=256)
+        frames.append(frame.quantize(palette=palette, dither=Image.Dither.NONE))
+    frames[0].save(
+        ROOT / "assets/dashboard.gif",
+        save_all=True,
+        append_images=frames[1:],
+        duration=50,
+        loop=0,
+        optimize=False,
+        disposal=1,
+    )
+    frames[len(frames) // 2].save(ROOT / "assets/dashboard.png")
 
 
 if __name__ == "__main__":
@@ -74,11 +86,16 @@ if __name__ == "__main__":
         DATA.write_text(json.dumps(data, indent=2) + "\n")
     else:
         data = json.loads(DATA.read_text())
-    (ROOT / "assets/dashboard.svg").write_text(dashboard(data))
+    dashboard(data)
     readme = ROOT / "README.md"
     before, rest = readme.read_text().split("<!-- stats:start -->")
     _, after = rest.split("<!-- stats:end -->")
     counts = ", ".join(f"{value:,} {label}" for label, value in data["totals"].items())
     alt = f'Public activity on {data["date"]}. {counts}.'
-    image = f'<img src="assets/dashboard.svg" width="100%" alt="{alt}">'
-    readme.write_text(f"{before}<!-- stats:start -->\n{image}\n<!-- stats:end -->{after}")
+    image = f"""<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
+  <img src="assets/dashboard.gif" width="100%" alt="{alt}">
+</picture>"""
+    readme.write_text(
+        f"{before}<!-- stats:start -->\n{image}\n<!-- stats:end -->{after}"
+    )
