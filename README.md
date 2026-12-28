@@ -8,8 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kevin-foong/"><img src="assets/profile-linkedin.svg" width="132" height="52" alt="LinkedIn"></a>&#8288;<a href="https://medium.com/@kevin9foong"><img src="assets/profile-medium.svg" width="132" height="52" alt="Medium"></a>
-  <a href="https://leetcode.com/u/kevin9foong/"><img src="assets/profile-leetcode.svg" width="132" height="52" alt="LeetCode"></a>&#8288;<a href="https://open.kattis.com/users/kevin9foong"><img src="assets/profile-kattis.svg" width="132" height="52" alt="Kattis"></a>
+  <a href="https://www.linkedin.com/in/kevin-foong/"><img src="assets/social-linkedin.svg" width="132" height="52" alt="LinkedIn"></a>&#8288;<a href="https://medium.com/@kevin9foong"><img src="assets/social-medium.svg" width="132" height="52" alt="Medium"></a>&#8203;<a href="https://leetcode.com/u/kevin9foong/"><img src="assets/social-leetcode.svg" width="132" height="52" alt="LeetCode"></a>&#8288;<a href="https://open.kattis.com/users/kevin9foong"><img src="assets/social-kattis.svg" width="132" height="52" alt="Kattis"></a>
 </p>
 
 ## 🛠️ My Projects
