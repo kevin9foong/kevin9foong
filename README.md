@@ -13,7 +13,7 @@
 
 ## 🛠️ My Projects
 
-<img src="scripts/logos/canopy.svg" width="34" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
+<img src="scripts/logos/canopy.svg" width="34" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run your coding agents 24/7, all in one window.
 
 ## 🚀 Experience
 
