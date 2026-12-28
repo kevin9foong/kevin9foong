@@ -1,56 +1,50 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-narrow-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/header-narrow-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-wide-dark.svg">
-  <img src="assets/header-wide-light.svg" width="100%" alt="Kevin Foong. Below the name, 432 dots are stacked by month from June 2024 to December 2026, one for each of my pull requests merged into FormSG.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-narrow-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/hero-wide-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-wide-light-still.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg">
+  <img src="assets/hero-wide-light.svg" width="100%" alt="Hi there! Welcome to my profile. Open source at heart. Fine strands of light weave into a heart.">
 </picture>
 
-<sub>Each dot is one of my pull requests merged into <a href="https://github.com/opengovsg/FormSG">FormSG</a>. There are 432, from June 2024 to December 2026.</sub>
+<p>
+  <a href="https://leetcode.com/u/kevin9foong/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-leetcode-dark.svg"><img src="assets/link-leetcode-light.svg" height="44" alt="LeetCode"></picture></a>
+  <a href="https://open.kattis.com/users/kevin9foong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-kattis-dark.svg"><img src="assets/link-kattis-light.svg" height="44" alt="Kattis"></picture></a>
+  <a href="https://medium.com/@kevin9foong"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="44" alt="Medium"></picture></a>
+  <a href="https://www.linkedin.com/in/kevin-foong/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="44" alt="LinkedIn"></picture></a>
+</p>
 
-I'm a software engineer at [Open Government Products](https://www.open.gov.sg/) in Singapore. I work on FormSG, the government's open source form builder. In my own time I build developer tools and the odd game.
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-rocket-dark.svg"><img src="assets/icon-rocket-light.svg" width="24" height="24" align="absmiddle" alt=""></picture> Experience
 
-**[LinkedIn](https://www.linkedin.com/in/kevin-foong/)** &nbsp;·&nbsp; **[Medium](https://medium.com/@kevin9foong)**
+<p>
+  <a href="https://www.open.gov.sg/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ogp-dark.svg"><img src="assets/card-ogp-light.svg" width="420" alt="Open Government Products. Software and Product Engineering."></picture></a>
+  <a href="https://www.paypal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-paypal-dark.svg"><img src="assets/card-paypal-light.svg" width="420" alt="PayPal. Machine Learning and Backend Software Engineering."></picture></a>
+</p>
 
-<br>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-cap-dark.svg"><img src="assets/icon-cap-light.svg" width="24" height="24" align="absmiddle" alt=""></picture> Education
 
-## Things I've built
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nus-dark.svg"><img src="assets/card-nus-light.svg" width="420" alt="National University of Singapore. Computer Science."></picture>
 
-### [Canopy](https://github.com/kevin9foong/canopy_app)
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-laptop-dark.svg"><img src="assets/icon-laptop-light.svg" width="24" height="24" align="absmiddle" alt=""></picture> Technical Skills
 
-A desktop terminal that runs your coding agents side by side and lets them hand work to each other. Built with Rust and TypeScript, for macOS and Windows.
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-narrow-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skills-narrow-light-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/skills-wide-dark-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/skills-wide-light-still.svg">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/skills-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-wide-dark.svg">
+  <img src="assets/skills-wide-light.svg" width="100%" alt="Full-stack Development: React, TypeScript, Java. Cloud and Infrastructure: AWS, Pulumi. Databases: MongoDB, PostgreSQL. Tooling: Docker.">
+</picture>
 
-<a href="https://github.com/kevin9foong/canopy_app">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/canopy-still.webp">
-    <img src="assets/canopy.webp" width="100%" alt="Four tasks run as a flow in Canopy. Plan the limiter finishes, then Build it and Write the tests run side by side, and Review both starts when the two are done.">
-  </picture>
-</a>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-chart-dark.svg"><img src="assets/icon-chart-light.svg" width="24" height="24" align="absmiddle" alt=""></picture> GitHub Stats
 
-<br>
-
-### [Anki Adventure](https://github.com/kevin9foong/anki-adventure)
-
-A monster-catching game that teaches Japanese vocabulary. Every flashcard you answer is a move in battle.
-
-<a href="https://github.com/kevin9foong/anki-adventure">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/anki-adventure-still.webp">
-    <img src="assets/anki-adventure.webp" width="100%" alt="Two views of Anki Adventure. On the left, a character walks around a pixel-art map. On the right, a battle asks for the meaning of 海, the answer shows as sea, and the player's monster attacks.">
-  </picture>
-</a>
-
-<br>
-
-## Where I've worked and studied
-
-- **Open Government Products** &nbsp;·&nbsp; Software and product engineering
-- **PayPal** &nbsp;·&nbsp; Machine learning and backend engineering
-- **National University of Singapore** &nbsp;·&nbsp; Computer Science
-
-I work with TypeScript, React, Java, MongoDB, PostgreSQL, AWS, Pulumi and Docker.
-
-## Recent writing
-
-- [Two ideas that will make every AI agent you build work better](https://medium.com/@kevin9foong/two-ideas-that-will-make-every-ai-agent-you-build-work-better-bed81bf9bdbe)
-- [Axios supply chain compromise: safeguarding your projects against dependency poisoning](https://medium.com/@kevin9foong/axios-supply-chain-compromise-safeguarding-your-projects-against-dependency-poisoning-7e4fa0a03a17)
-- [The skill of writing easy to review PRs](https://medium.com/@kevin9foong/the-skill-of-writing-easy-to-review-prs-my-experience-with-advanced-git-tricks-077ad67c4fb5)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/stats-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/stats-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-wide-dark.svg">
+  <img src="assets/stats-wide-light.svg" width="100%" alt="Public GitHub totals: 1,750 commits, 902 pull requests, 514 reviews, 174 issues.">
+</picture>
