@@ -1,53 +1,56 @@
-<h1 align="center">Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">Welcome to my profile. Open Source 🫀 </h3>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-narrow-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-narrow-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-wide-dark.svg">
+  <img src="assets/header-wide-light.svg" width="100%" alt="Kevin Foong. Below the name, 432 dots are stacked by month from June 2024 to December 2026, one for each of my pull requests merged into FormSG.">
+</picture>
 
-<div align="center">
+<sub>Each dot is one of my pull requests merged into <a href="https://github.com/opengovsg/FormSG">FormSG</a>. There are 432, from June 2024 to December 2026.</sub>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kevin9foong/)
-[![Kattis](https://img.shields.io/badge/Kattis-FF4B1F?style=for-the-badge&logo=data:image/png;base64,LOGO_PLACEHOLDER)](https://open.kattis.com/users/kevin9foong)
-[![Medium](https://img.shields.io/badge/Medium-333333?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kevin9foong)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-foong/)
- 
-</div>
+I'm a software engineer at [Open Government Products](https://www.open.gov.sg/) in Singapore. I work on FormSG, the government's open source form builder. In my own time I build developer tools and the odd game.
 
-## 🚀 Experience
+**[LinkedIn](https://www.linkedin.com/in/kevin-foong/)** &nbsp;·&nbsp; **[Medium](https://medium.com/@kevin9foong)**
 
-<div style="display: flex; align-items: center; margin-bottom: 10px">
-   <a href="https://www.open.gov.sg/">
-    <img alt="OGP" src="https://img.shields.io/badge/Open_Government_Products-252938?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQgMTJDNCAxNi40MTgzIDcuNTgxNzIgMjAgMTIgMjBDMTYuNDE4MyAyMCAyMCAxNi40MTgzIDIwIDEyQzIwIDcuNTgxNzIgMTYuNDE4MyA0IDEyIDRDNy41ODE3MiA0IDQgNy41ODE3MiA0IDEyWiIgc3Ryb2tlPSIjMjE5NkYzIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+"/>
-  </a>
-  <span style="margin-left: 8px">• Software & Product Engineering</span>
-</div>
+<br>
 
-<div style="display: flex; align-items: center; margin-bottom: 10px">
-  <a href="https://www.paypal.com">
-    <img alt="PayPal" src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"/>
-  </a>
-  <span style="margin-left: 8px">• Machine Learning & Backend Software Engineering</span>
-</div>
- 
-## 🎓 Education
+## Things I've built
 
-![NUS](https://img.shields.io/badge/National_University_of_Singapore-00529B?style=for-the-badge&logo=data:image/png;base64,LOGO_PLACEHOLDER) • Computer Science
+### [Canopy](https://github.com/kevin9foong/canopy_app)
 
-## 💻 Technical Skills
+A desktop terminal that runs your coding agents side by side and lets them hand work to each other. Built with Rust and TypeScript, for macOS and Windows.
 
-### Full-stack Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<a href="https://github.com/kevin9foong/canopy_app">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/canopy-still.webp">
+    <img src="assets/canopy.webp" width="100%" alt="Four tasks run as a flow in Canopy. Plan the limiter finishes, then Build it and Write the tests run side by side, and Review both starts when the two are done.">
+  </picture>
+</a>
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+<br>
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+### [Anki Adventure](https://github.com/kevin9foong/anki-adventure)
 
-### Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+A monster-catching game that teaches Japanese vocabulary. Every flashcard you answer is a move in battle.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kevin9foong&show_icons=true&theme=radical" alt="GitHub Stats" />
-</div>
+<a href="https://github.com/kevin9foong/anki-adventure">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/anki-adventure-still.webp">
+    <img src="assets/anki-adventure.webp" width="100%" alt="Two views of Anki Adventure. On the left, a character walks around a pixel-art map. On the right, a battle asks for the meaning of 海, the answer shows as sea, and the player's monster attacks.">
+  </picture>
+</a>
+
+<br>
+
+## Where I've worked and studied
+
+- **Open Government Products** &nbsp;·&nbsp; Software and product engineering
+- **PayPal** &nbsp;·&nbsp; Machine learning and backend engineering
+- **National University of Singapore** &nbsp;·&nbsp; Computer Science
+
+I work with TypeScript, React, Java, MongoDB, PostgreSQL, AWS, Pulumi and Docker.
+
+## Recent writing
+
+- [Two ideas that will make every AI agent you build work better](https://medium.com/@kevin9foong/two-ideas-that-will-make-every-ai-agent-you-build-work-better-bed81bf9bdbe)
+- [Axios supply chain compromise: safeguarding your projects against dependency poisoning](https://medium.com/@kevin9foong/axios-supply-chain-compromise-safeguarding-your-projects-against-dependency-poisoning-7e4fa0a03a17)
+- [The skill of writing easy to review PRs](https://medium.com/@kevin9foong/the-skill-of-writing-easy-to-review-prs-my-experience-with-advanced-git-tricks-077ad67c4fb5)
