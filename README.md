@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/kevin-foong/"><img src="assets/social-linkedin.svg" width="132" height="52" alt="LinkedIn"></a>&#8288;<a href="https://medium.com/@kevin9foong"><img src="assets/social-medium.svg" width="132" height="52" alt="Medium"></a>&#8203;<a href="https://leetcode.com/u/kevin9foong/"><img src="assets/social-leetcode.svg" width="132" height="52" alt="LeetCode"></a>&#8288;<a href="https://open.kattis.com/users/kevin9foong"><img src="assets/social-kattis.svg" width="132" height="52" alt="Kattis"></a>
 </p>
 
-## 🛠️ My Projects
+## 🛠️ Featured Projects
 
 <img src="scripts/logos/canopy.svg" width="34" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run your coding agents 24/7, all in one window.
 
