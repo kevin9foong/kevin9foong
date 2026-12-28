@@ -1,53 +1,42 @@
-<h1 align="center">Hi there! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></h1>
-<h3 align="center">Welcome to my profile. Open Source 🫀 </h3>
+<h1 align="center">Hi there! <picture><source media="(prefers-reduced-motion: reduce)" srcset="scripts/logos/wave.svg"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋"></picture></h1>
+<h3 align="center">Welcome to my profile. Open Source 🫀</h3>
 
 <div align="center">
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/kevin9foong/)
-[![Kattis](https://img.shields.io/badge/Kattis-FF4B1F?style=for-the-badge&logo=data:image/png;base64,LOGO_PLACEHOLDER)](https://open.kattis.com/users/kevin9foong)
-[![Medium](https://img.shields.io/badge/Medium-333333?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@kevin9foong)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-foong/)
- 
+[![LeetCode](https://img.shields.io/badge/LeetCode-171938?style=for-the-badge&logo=leetcode&logoColor=FFB497)](https://leetcode.com/u/kevin9foong/)
+[![Kattis](https://img.shields.io/badge/Kattis-282251?style=for-the-badge)](https://open.kattis.com/users/kevin9foong)
+[![Medium](https://img.shields.io/badge/Medium-342454?style=for-the-badge&logo=medium&logoColor=FFABCB)](https://medium.com/@kevin9foong)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-542D56?style=for-the-badge)](https://www.linkedin.com/in/kevin-foong/)
+
 </div>
+
+## Canopy Suite
+
+<img src="scripts/logos/canopy.svg" width="32" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
 
 ## 🚀 Experience
 
-<div style="display: flex; align-items: center; margin-bottom: 10px">
-   <a href="https://www.open.gov.sg/">
-    <img alt="OGP" src="https://img.shields.io/badge/Open_Government_Products-252938?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTQgMTJDNCAxNi40MTgzIDcuNTgxNzIgMjAgMTIgMjBDMTYuNDE4MyAyMCAyMCAxNi40MTgzIDIwIDEyQzIwIDcuNTgxNzIgMTYuNDE4MyA0IDEyIDRDNy41ODE3MiA0IDQgNy41ODE3MiA0IDEyWiIgc3Ryb2tlPSIjMjE5NkYzIiBzdHJva2Utd2lkdGg9IjIiLz4KPC9zdmc+"/>
-  </a>
-  <span style="margin-left: 8px">• Software & Product Engineering</span>
-</div>
+<img src="scripts/logos/ogp.svg" width="28" align="absmiddle" alt="">&nbsp; <a href="https://www.open.gov.sg/"><strong>Open Government Products</strong></a> • Software &amp; Product Engineering
 
-<div style="display: flex; align-items: center; margin-bottom: 10px">
-  <a href="https://www.paypal.com">
-    <img alt="PayPal" src="https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white"/>
-  </a>
-  <span style="margin-left: 8px">• Machine Learning & Backend Software Engineering</span>
-</div>
- 
+<img src="scripts/logos/paypal.svg" width="28" align="absmiddle" alt="">&nbsp; <a href="https://www.paypal.com/"><strong>PayPal</strong></a> • Machine Learning &amp; Backend Software Engineering
+
 ## 🎓 Education
 
-![NUS](https://img.shields.io/badge/National_University_of_Singapore-00529B?style=for-the-badge&logo=data:image/png;base64,LOGO_PLACEHOLDER) • Computer Science
+<img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="36" align="absmiddle" alt="NUS">&nbsp; <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> • Computer Science
 
 ## 💻 Technical Skills
 
-### Full-stack Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<img src="scripts/logos/react.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://react.dev/"><strong>React</strong></a> &nbsp; <img src="scripts/logos/typescript.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.typescriptlang.org/"><strong>TypeScript</strong></a> &nbsp; <img src="scripts/logos/java.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.java.com/"><strong>Java</strong></a> • Full-stack Development
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Pulumi](https://img.shields.io/badge/Pulumi-8A3391?style=for-the-badge&logo=pulumi&logoColor=white)
+<img src="scripts/logos/aws.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://aws.amazon.com/"><strong>AWS</strong></a> &nbsp; <img src="scripts/logos/pulumi.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.pulumi.com/"><strong>Pulumi</strong></a> • Cloud & Infrastructure
 
-### Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="scripts/logos/mongodb.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.mongodb.com/"><strong>MongoDB</strong></a> &nbsp; <img src="scripts/logos/postgresql.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.postgresql.org/"><strong>PostgreSQL</strong></a> • Databases
 
-### Tooling
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+<img src="scripts/logos/docker.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.docker.com/"><strong>Docker</strong></a> • Tooling
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kevin9foong&show_icons=true&theme=radical" alt="GitHub Stats" />
-</div>
+<!-- stats:start -->
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
+  <img src="assets/dashboard.gif" width="100%" alt="Public activity on 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">
+</picture>
+<!-- stats:end -->
