@@ -1,0 +1,154 @@
+{
+  "months": [
+    {
+      "year": 2026,
+      "month": 1,
+      "areas": {
+        "Frontend": 2,
+        "Backend": 0,
+        "Infrastructure": 2,
+        "Tests & docs": 0,
+        "AI & agents": 0
+      },
+      "private": 20
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "areas": {
+        "Frontend": 6,
+        "Backend": 6,
+        "Infrastructure": 13,
+        "Tests & docs": 1,
+        "AI & agents": 0
+      },
+      "private": 59
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "areas": {
+        "Frontend": 6,
+        "Backend": 0,
+        "Infrastructure": 5,
+        "Tests & docs": 0,
+        "AI & agents": 0
+      },
+      "private": 20
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "areas": {
+        "Frontend": 2,
+        "Backend": 4,
+        "Infrastructure": 3,
+        "Tests & docs": 0,
+        "AI & agents": 0
+      },
+      "private": 70
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "areas": {
+        "Frontend": 3,
+        "Backend": 4,
+        "Infrastructure": 3,
+        "Tests & docs": 0,
+        "AI & agents": 1
+      },
+      "private": 27
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "areas": {
+        "Frontend": 4,
+        "Backend": 1,
+        "Infrastructure": 5,
+        "Tests & docs": 1,
+        "AI & agents": 6
+      },
+      "private": 40
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "areas": {
+        "Frontend": 21,
+        "Backend": 8,
+        "Infrastructure": 7,
+        "Tests & docs": 3,
+        "AI & agents": 0
+      },
+      "private": 40
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "areas": {
+        "Frontend": 1,
+        "Backend": 14,
+        "Infrastructure": 1,
+        "Tests & docs": 0,
+        "AI & agents": 1
+      },
+      "private": 239
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "areas": {
+        "Frontend": 6,
+        "Backend": 20,
+        "Infrastructure": 2,
+        "Tests & docs": 2,
+        "AI & agents": 10
+      },
+      "private": 60
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "areas": {
+        "Frontend": 3,
+        "Backend": 6,
+        "Infrastructure": 1,
+        "Tests & docs": 1,
+        "AI & agents": 0
+      },
+      "private": 370
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "areas": {
+        "Frontend": 1,
+        "Backend": 2,
+        "Infrastructure": 0,
+        "Tests & docs": 1,
+        "AI & agents": 1
+      },
+      "private": 57
+    },
+    {
+      "year": 2026,
+      "month": 12,
+      "areas": {
+        "Frontend": 148,
+        "Backend": 60,
+        "Infrastructure": 9,
+        "Tests & docs": 23,
+        "AI & agents": 11
+      },
+      "private": 826
+    }
+  ],
+  "totals": {
+    "Commits": 1754,
+    "Pull requests": 903,
+    "Reviews": 514,
+    "Issues": 174
+  }
+}
