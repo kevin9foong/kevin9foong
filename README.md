@@ -3,16 +3,13 @@
   <img src="assets/greeting.gif" width="100%" alt="Hi there! 👋 I'm Kevin Foong — Welcome to my profile. Open Source 🫀">
 </picture>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/kevin-foong/"><img src="assets/link-linkedin-dark.svg" height="44" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://medium.com/@kevin9foong"><img src="assets/link-medium-dark.svg" height="44" alt="Medium"></a>
+</p>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-171938?style=for-the-badge&logo=leetcode&logoColor=FFB497)](https://leetcode.com/u/kevin9foong/)
-[![Kattis](https://img.shields.io/badge/Kattis-282251?style=for-the-badge)](https://open.kattis.com/users/kevin9foong)
-[![Medium](https://img.shields.io/badge/Medium-342454?style=for-the-badge&logo=medium&logoColor=FFABCB)](https://medium.com/@kevin9foong)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-542D56?style=for-the-badge)](https://www.linkedin.com/in/kevin-foong/)
-
-</div>
-
-## Canopy Suite
+## My Projects
 
 <img src="scripts/logos/canopy.svg" width="32" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
 
@@ -35,6 +32,12 @@
 <img src="scripts/logos/mongodb.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.mongodb.com/"><strong>MongoDB</strong></a> &nbsp; <img src="scripts/logos/postgresql.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.postgresql.org/"><strong>PostgreSQL</strong></a> • Databases
 
 <img src="scripts/logos/docker.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.docker.com/"><strong>Docker</strong></a> • Tooling
+
+<p>
+  <a href="https://leetcode.com/u/kevin9foong/"><img src="assets/link-leetcode-dark.svg" height="36" alt="LeetCode"></a>
+  &nbsp;
+  <a href="https://open.kattis.com/users/kevin9foong"><img src="assets/link-kattis-dark.svg" height="36" alt="Kattis"></a>
+</p>
 
 <!-- stats:start -->
 <picture>
