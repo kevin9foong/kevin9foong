@@ -1,5 +1,7 @@
-<h1 align="center">Hi there! <picture><source media="(prefers-reduced-motion: reduce)" srcset="scripts/logos/wave.svg"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋"></picture></h1>
-<h3 align="center">Welcome to my profile. Open Source 🫀</h3>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/greeting.png">
+  <img src="assets/greeting.gif" width="100%" alt="Hi there! 👋 I'm Kevin Foong — Welcome to my profile. Open Source 🫀">
+</picture>
 
 <div align="center">
 
