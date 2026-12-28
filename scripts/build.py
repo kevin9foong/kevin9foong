@@ -40,12 +40,15 @@ def dashboard(snapshot):
     def text(x, y, message, size, color):
         draw.text((x, y), message, fill=color, font=ImageFont.load_default(size=size))
 
-    text(30, 18, "> public activity", 23, "#ffacb4")
-    text(236, 22, stamp, 18, "#c1b5e3")
+    text(30, 18, "Public totals", 23, "#ffacb4")
+    text(188, 21, f"As of {stamp}", 19, "#c1b5e3")
     for i, (label, value) in enumerate(totals.items()):
         x, y = 30 + i % 2 * 193, 57 + i // 2 * 85
         text(x, y, f"{value:,}", 40, "#fff3dc")
         text(x, y + 45, label, 21, "#c5b8fa")
+
+    # The narrow version keeps the figures at reading size without the road.
+    panel.crop((0, 0, 388, 238)).save(ROOT / "assets/dashboard-mobile.png")
 
     # Crossfade only the edge of the road scene, leaving the figures opaque.
     mask = Image.new("L", (448, 238), 255)
@@ -71,7 +74,7 @@ def dashboard(snapshot):
         append_images=frames[1:],
         duration=50,
         loop=0,
-        optimize=False,
+        optimize=True,
         disposal=1,
     )
     frames[len(frames) // 2].save(ROOT / "assets/dashboard.png")
@@ -91,8 +94,9 @@ if __name__ == "__main__":
     before, rest = readme.read_text().split("<!-- stats:start -->")
     _, after = rest.split("<!-- stats:end -->")
     counts = ", ".join(f"{value:,} {label}" for label, value in data["totals"].items())
-    alt = f'Public activity on {data["date"]}. {counts}.'
+    alt = f'Public totals as of {data["date"]}. {counts}.'
     image = f"""<picture>
+  <source media="(max-width: 640px)" srcset="assets/dashboard-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
   <img src="assets/dashboard.gif" width="100%" alt="{alt}">
 </picture>"""

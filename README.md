@@ -1,20 +1,19 @@
+<p align="center">
 <picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/greeting-mobile.png">
+  <source media="(max-width: 640px)" srcset="assets/greeting-mobile.gif">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/greeting.png">
   <img src="assets/greeting.gif" width="100%" alt="Hi there! 👋 I'm Kevin Foong — Welcome to my profile. Open Source 🫀">
 </picture>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/kevin-foong/"><img src="assets/social-linkedin.svg" width="132" height="52" alt="LinkedIn"></a>&#8288;<a href="https://medium.com/@kevin9foong"><img src="assets/social-medium.svg" width="132" height="52" alt="Medium"></a>&#8203;<a href="https://leetcode.com/u/kevin9foong/"><img src="assets/social-leetcode.svg" width="132" height="52" alt="LeetCode"></a>&#8288;<a href="https://open.kattis.com/users/kevin9foong"><img src="assets/social-kattis.svg" width="132" height="52" alt="Kattis"></a>
+</p>
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-171938?style=for-the-badge&logo=leetcode&logoColor=FFB497)](https://leetcode.com/u/kevin9foong/)
-[![Kattis](https://img.shields.io/badge/Kattis-282251?style=for-the-badge)](https://open.kattis.com/users/kevin9foong)
-[![Medium](https://img.shields.io/badge/Medium-342454?style=for-the-badge&logo=medium&logoColor=FFABCB)](https://medium.com/@kevin9foong)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-542D56?style=for-the-badge)](https://www.linkedin.com/in/kevin-foong/)
+## 🛠️ My Projects
 
-</div>
-
-## Canopy Suite
-
-<img src="scripts/logos/canopy.svg" width="32" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
+<img src="scripts/logos/canopy.svg" width="34" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
 
 ## 🚀 Experience
 
@@ -24,21 +23,26 @@
 
 ## 🎓 Education
 
-<img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="36" align="absmiddle" alt="NUS">&nbsp; <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> • Computer Science
+<img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="28" align="absmiddle" alt="">&nbsp; <a href="https://www.nus.edu.sg/"><strong>National University of Singapore</strong></a> • Computer Science
 
 ## 💻 Technical Skills
 
-<img src="scripts/logos/react.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://react.dev/"><strong>React</strong></a> &nbsp; <img src="scripts/logos/typescript.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.typescriptlang.org/"><strong>TypeScript</strong></a> &nbsp; <img src="scripts/logos/java.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.java.com/"><strong>Java</strong></a> • Full-stack Development
+**Full-stack Development**<br>
+<img src="scripts/logos/react.svg" width="24" align="absmiddle" alt="">&nbsp;React &nbsp; <img src="scripts/logos/typescript.svg" width="24" align="absmiddle" alt="">&nbsp;TypeScript &nbsp; <img src="scripts/logos/java.svg" width="24" align="absmiddle" alt="">&nbsp;Java
 
-<img src="scripts/logos/aws.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://aws.amazon.com/"><strong>AWS</strong></a> &nbsp; <img src="scripts/logos/pulumi.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.pulumi.com/"><strong>Pulumi</strong></a> • Cloud & Infrastructure
+**Cloud & Infrastructure**<br>
+<img src="scripts/logos/aws.svg" width="24" align="absmiddle" alt="">&nbsp;AWS &nbsp; <img src="scripts/logos/pulumi.svg" width="24" align="absmiddle" alt="">&nbsp;Pulumi
 
-<img src="scripts/logos/mongodb.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.mongodb.com/"><strong>MongoDB</strong></a> &nbsp; <img src="scripts/logos/postgresql.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.postgresql.org/"><strong>PostgreSQL</strong></a> • Databases
+**Databases**<br>
+<img src="scripts/logos/mongodb.svg" width="24" align="absmiddle" alt="">&nbsp;MongoDB &nbsp; <img src="scripts/logos/postgresql.svg" width="24" align="absmiddle" alt="">&nbsp;PostgreSQL
 
-<img src="scripts/logos/docker.svg" width="24" align="absmiddle" alt="">&nbsp; <a href="https://www.docker.com/"><strong>Docker</strong></a> • Tooling
+**Tooling**<br>
+<img src="scripts/logos/docker.svg" width="24" align="absmiddle" alt="">&nbsp;Docker
 
 <!-- stats:start -->
 <picture>
+  <source media="(max-width: 640px)" srcset="assets/dashboard-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
-  <img src="assets/dashboard.gif" width="100%" alt="Public activity on 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">
+  <img src="assets/dashboard.gif" width="100%" alt="Public totals as of 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">
 </picture>
 <!-- stats:end -->
