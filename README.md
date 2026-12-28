@@ -1,8 +1,13 @@
-<img src="assets/afterglow.png" width="100%" alt="Kevin Foong — a coastal drive at sunset, with pink light reflecting across the bay.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/afterglow.png">
+  <source type="image/avif" srcset="assets/drive.avif">
+  <img src="assets/afterglow.png" width="100%" alt="A terminal over a coastal sunset runs whoami and prints kevinfoong.">
+</picture>
+
+<h1 align="center">Hi there! <picture><source media="(prefers-reduced-motion: reduce)" srcset="scripts/logos/wave.svg"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋"></picture></h1>
+<h3 align="center">Welcome to my profile. Open Source 🫀</h3>
 
 <div align="center">
-
-**Hi there! 👋 Welcome to my profile. I love open source.**
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-171938?style=for-the-badge&logo=leetcode&logoColor=FFB497)](https://leetcode.com/u/kevin9foong/)
 [![Kattis](https://img.shields.io/badge/Kattis-282251?style=for-the-badge)](https://open.kattis.com/users/kevin9foong)
@@ -13,26 +18,29 @@
 
 ## Canopy Suite
 
-[**Canopy**](https://github.com/kevin9foong/canopy_app) brings your coding agents and dev servers into one window. Hand tasks between agents and see who needs your attention.
+- [**Canopy**](https://github.com/kevin9foong/canopy_app) runs coding agents and dev servers in one window.
+- Hand tasks between agents and see which one needs you.
 
+<p align="center">
 <a href="https://github.com/kevin9foong/canopy_app">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-still.webp">
     <source type="video/mp4" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-safari.avif">
     <source type="image/avif" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero.avif">
-    <img src="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-still.webp" width="100%" alt="Canopy gathers Claude Code, Codex, Gemini CLI and OpenCode into one workspace.">
+    <img src="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-still.webp" width="470" alt="Canopy gathers Claude Code, Codex, Gemini CLI and OpenCode into one workspace.">
   </picture>
 </a>
+</p>
 
 ## 🚀 Experience
 
-[![Open Government Products](https://img.shields.io/badge/Open_Government_Products-171938?style=for-the-badge)](https://www.open.gov.sg/) • Software & Product Engineering
+<a href="https://www.open.gov.sg/"><img src="scripts/logos/ogp.svg" width="28" align="absmiddle" alt=""> <strong>Open Government Products</strong></a> • Software &amp; Product Engineering
 
-[![PayPal](https://img.shields.io/badge/PayPal-282251?style=for-the-badge&logo=paypal&logoColor=B3C5FF)](https://www.paypal.com) • Machine Learning & Backend Software Engineering
+<a href="https://www.paypal.com/"><img src="scripts/logos/paypal.svg" width="28" align="absmiddle" alt=""> <strong>PayPal</strong></a> • Machine Learning &amp; Backend Software Engineering
 
 ## 🎓 Education
 
-![NUS](https://img.shields.io/badge/National_University_of_Singapore-342454?style=for-the-badge) • Computer Science
+<a href="https://www.nus.edu.sg/"><img src="https://www.nus.edu.sg/images/default-source/base/logo.png" height="36" align="absmiddle" alt="NUS"> <strong>National University of Singapore</strong></a> • Computer Science
 
 ## 💻 Technical Skills
 
@@ -51,8 +59,6 @@
 
 ### Tooling
 ![Docker](https://img.shields.io/badge/Docker-171938?style=for-the-badge&logo=docker&logoColor=FFABCB)
-
-## GitHub stats
 
 <!-- stats:start -->
 <img src="assets/dashboard.svg" width="100%" alt="Public activity on 2026-12-28. 1,754 Commits, 903 Pull requests, 514 PRs reviewed, 174 Issues.">

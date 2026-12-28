@@ -30,6 +30,12 @@ def dashboard(snapshot):
     peak = max(1, *totals.values())
     stamp = date.fromisoformat(snapshot["date"]).strftime("%d %b %Y")
     parts = [f'''<svg xmlns="http://www.w3.org/2000/svg" width="640" height="256" viewBox="0 0 640 256" font-family="Helvetica,Arial,sans-serif">
+<style>
+@media (prefers-reduced-motion: no-preference) {{
+  .level {{ animation: rise 950ms cubic-bezier(.16,1,.3,1) backwards }}
+  @keyframes rise {{ from {{ transform:scaleX(.035) }} to {{ transform:scaleX(1) }} }}
+}}
+</style>
 <defs>
   <linearGradient id="sky" x2="1" y2=".5">
     <stop stop-color="#0b163c"/><stop offset="1" stop-color="#321c43"/>
@@ -52,7 +58,7 @@ def dashboard(snapshot):
   <text y="17" fill="#ebeaff" font-size="20">{label}</text>
   <g transform="translate(164)" mask="url(#meter)">
     <rect width="320" height="20" fill="#49426a"/>
-    <rect width="{length}" height="20" fill="url(#dusk)"/>
+    <rect class="level" style="animation-delay:{i*85}ms" width="{length}" height="20" fill="url(#dusk)"/>
   </g>
   <text x="582" y="18" text-anchor="end" fill="#fff4ea" font-size="25" font-weight="bold">{value:,}</text>
 </g>''')
