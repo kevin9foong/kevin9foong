@@ -1,8 +1,3 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/afterglow.png">
-  <img src="assets/drive.gif" width="100%" alt="A coupe follows a winding coastal highway at sunset. A terminal runs whoami and prints kevinfoong.">
-</picture>
-
 <h1 align="center">Hi there! <picture><source media="(prefers-reduced-motion: reduce)" srcset="scripts/logos/wave.svg"><img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30" alt="👋"></picture></h1>
 <h3 align="center">Welcome to my profile. Open Source 🫀</h3>
 
@@ -17,18 +12,7 @@
 
 ## Canopy Suite
 
-- [**Canopy**](https://github.com/kevin9foong/canopy_app): Run coding agents and dev servers together and hand tasks between agents.
-
-<p align="center">
-<a href="https://github.com/kevin9foong/canopy_app">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-still.webp">
-    <source type="video/mp4" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-safari.avif">
-    <source type="image/avif" srcset="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero.avif">
-    <img src="https://raw.githubusercontent.com/kevin9foong/canopy_app/main/docs/images/hero-still.webp" width="470" alt="Canopy gathers Claude Code, Codex, Gemini CLI and OpenCode into one workspace.">
-  </picture>
-</a>
-</p>
+<img src="scripts/logos/canopy.svg" width="32" align="absmiddle" alt="">&nbsp; <a href="https://github.com/kevin9foong/canopy_app"><strong>Canopy</strong></a> • Run coding agents and dev servers together and hand tasks between agents.
 
 ## 🚀 Experience
 

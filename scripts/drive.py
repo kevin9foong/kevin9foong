@@ -1,16 +1,13 @@
-"""Generate the looping profile GIF and reduced-motion poster with Pillow."""
+"""Render the coastal highway for the public activity dashboard."""
 
 from math import sin, cos, tau, exp
-from pathlib import Path
 from random import Random
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
-OUT = Path(__file__).resolve().parents[1] / "assets"
 W, H = 768, 288
 N = 140
 horizon = 154
-font = ImageFont.load_default(size=23)
 
 
 def mix(a, b, t):
@@ -164,12 +161,9 @@ def palm(d, x, y, h, side):
             )
 
 
-def coupe(d, x, y, turn):
-    # The rear axle tracks the road. The roof shifts with the steering angle.
+def coupe(d, x, y):
     def poly(color, *pts):
-        d.polygon(
-            [(x + a + round(turn * max(0, -b - 20)), y + b) for a, b in pts], color
-        )
+        d.polygon([(x + a, y + b) for a, b in pts], color)
 
     def box(l, t, r, b, c):
         d.rectangle((x + l, y + t, x + r, y + b), c)
@@ -214,23 +208,15 @@ def coupe(d, x, y, turn):
     box(-4, -30, 4, -29, "#f6cce7")
 
 
-def frame(sky, f, *, compact=False):
+def frame(sky, f):
     im = sky.copy()
     d = ImageDraw.Draw(im)
     p = f / N
-    t = p * tau
 
-    # One lap covers 168 metres. Project road samples by inverse camera depth.
-    camera = 36 if not compact else 154
-
+    # Project the straight highway by inverse camera depth.
     def road(z):
         depth = 870 / z
-        shift = 14 * (sin(t + z * tau / 168) - sin(t))
-        return (
-            round(384 + shift * 350 / z - camera * cos(t)),
-            round(horizon + depth),
-            round(depth * 2.42),
-        )
+        return 384, round(horizon + depth), round(depth * 2.42)
 
     for h in range(1, H - horizon):
         z = 870 / h
@@ -283,7 +269,6 @@ def frame(sky, f, *, compact=False):
             x, y, w = road(z)
             palm(d, x + side * (w + round(2080 / z)), y, round(1950 / z), side)
     x, y, _ = road(9.5)
-    x += round(17 * sin(t - 0.5))
     for k in (-44, 44):
         for i in range(24):
             a = x + k + int(i * k / 90)
@@ -291,49 +276,5 @@ def frame(sky, f, *, compact=False):
                 (a - 11 - i // 5, y + i, a + 11 + i // 5, y + i),
                 mix((161, 32, 79), (56, 32, 66), i / 24),
             )
-    coupe(d, x, y + round(0.8 * sin(8 * t)), 0.26 * sin(t + 0.4))
-    if compact:
-        return im
-    cmd = "> whoami"[: max(2, min(8, 2 + int((p - 0.08) * 32)))]
-    if 0.02 < p < 0.91:
-        d.text(
-            (54, 35),
-            cmd,
-            font=font,
-            stroke_width=2,
-            stroke_fill="#171037",
-            fill="#ffbaae",
-        )
-        if p > 0.31:
-            d.text(
-                (54, 64),
-                "kevinfoong",
-                font=font,
-                stroke_width=2,
-                stroke_fill="#171037",
-                fill="#fff2d9",
-            )
-        if f % 14 < 9:
-            a = 54 + round(font.getlength("kevinfoong" if p > 0.31 else cmd))
-            b = 87 if p > 0.31 else 58
-            d.rectangle((a + 3, b - 3, a + 14, b), "#7ce7f9")
+    coupe(d, x, y)
     return im
-
-
-if __name__ == "__main__":
-    sky = coast()
-    palette = frame(sky, 63).quantize(256)
-    frames = [
-        frame(sky, i).quantize(palette=palette, dither=Image.Dither.NONE)
-        for i in range(N)
-    ]
-    frames[60].save(OUT / "afterglow.png")
-    frames[0].save(
-        OUT / "drive.gif",
-        save_all=True,
-        append_images=frames[1:],
-        duration=50,
-        loop=0,
-        optimize=False,
-        disposal=1,
-    )

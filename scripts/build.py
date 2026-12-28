@@ -31,7 +31,7 @@ def count(kind, query):
 
 
 def dashboard(snapshot):
-    """The miniature chase shares the hero's camera, palette and loop timing."""
+    """Keep the figures fixed alongside the animated highway."""
     totals = snapshot["totals"]
     stamp = date.fromisoformat(snapshot["date"]).strftime("%d %b %Y")
     panel = Image.new("RGB", (768, 238), "#100d2d")
@@ -56,7 +56,7 @@ def dashboard(snapshot):
     sky = drive.coast()
     for i in range(drive.N):
         scene = (
-            drive.frame(sky, i, compact=True)
+            drive.frame(sky, i)
             .crop((108, 0, 650, 288))
             .resize((448, 238), Image.Resampling.NEAREST)
         )
