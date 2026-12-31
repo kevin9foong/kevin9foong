@@ -43,6 +43,6 @@
 <picture>
   <source media="(max-width: 640px)" srcset="assets/dashboard-mobile.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/dashboard.png">
-  <img src="assets/dashboard.gif" width="100%" alt="Public totals as of 2026-12-30. 1,797 Commits, 945 Pull requests, 514 PRs reviewed, 175 Issues.">
+  <img src="assets/dashboard.gif" width="100%" alt="Public totals as of 2026-12-31. 1,797 Commits, 945 Pull requests, 514 PRs reviewed, 175 Issues.">
 </picture>
 <!-- stats:end -->
